@@ -2,6 +2,12 @@
 
 **Ask questions. Discover answers. Verify the evidence.**
 
+[![Deploy on Streamlit](https://img.shields.io/badge/Deploy%20on-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://share.streamlit.io/deploy?repository=yakshag30/DeepTrace&branch=main&mainModule=app.py)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/yakshag30/DeepTrace)
+[![GitHub repo](https://img.shields.io/badge/GitHub-yakshag30%2FDeepTrace-181717?logo=github&logoColor=white)](https://github.com/yakshag30/DeepTrace)
+
+Source code: [github.com/yakshag30/DeepTrace](https://github.com/yakshag30/DeepTrace)
+
 DeepTrace is a lightweight Python and Streamlit application that turns a PDF
 into a small, searchable knowledge base. Upload a document, ask a question in
 plain language, and DeepTrace returns a concise answer built from sentences in
@@ -229,9 +235,16 @@ broken images until the files exist.
 
 ## Live demo
 
-> **Deployment links:** _Not deployed yet._ Add the Streamlit Community Cloud
-> URL here after a successful deployment and verification. A Render URL can be
-> listed alongside it if you use the included `render.yaml` blueprint.
+> **Deployment links:** _Not deployed yet._ These entries stay explicit
+> placeholders until each deploy is live **and** tested; do not fill them in on
+> the strength of a green build alone.
+>
+> - **Streamlit Community Cloud:** _pending_ — replace with
+>   `https://<app-name>.streamlit.app` after verifying the live app.
+> - **Render:** _pending_ — replace with `https://<service-name>.onrender.com`
+>   after verifying the live app.
+>
+> Deploy buttons for both platforms are linked at the top of this README.
 
 ---
 
