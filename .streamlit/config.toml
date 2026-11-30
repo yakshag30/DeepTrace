@@ -1,0 +1,3 @@
+[server]
+# Keep the upload limit in step with the dashboard copy (10 MB).
+maxUploadSize = 10
