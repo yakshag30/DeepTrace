@@ -235,16 +235,8 @@ broken images until the files exist.
 
 ## Live demo
 
-> **Deployment links:** _Not deployed yet._ These entries stay explicit
-> placeholders until each deploy is live **and** tested; do not fill them in on
-> the strength of a green build alone.
->
-> - **Streamlit Community Cloud:** _pending_ — replace with
->   `https://<app-name>.streamlit.app` after verifying the live app.
-> - **Render:** _pending_ — replace with `https://<service-name>.onrender.com`
->   after verifying the live app.
->
-> Deploy buttons for both platforms are linked at the top of this README.
+- **Streamlit:** _link added once the deployed app is verified_
+- **Render:** _link added once the deployed app is verified_
 
 ---
 
