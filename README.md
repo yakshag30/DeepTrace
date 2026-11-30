@@ -389,3 +389,13 @@ The release was verified locally with:
 - Table and figure extraction.
 - Persistent storage and user accounts (only if the deployment requires them).
 - Automated tests and a CI workflow on GitHub.
+
+---
+
+## License
+
+DeepTrace is released under the [MIT License](LICENSE).
+
+You may use, modify and redistribute it, including commercially, as long as
+the copyright and permission notice are retained. The software is provided
+"as is", without warranty of any kind.
